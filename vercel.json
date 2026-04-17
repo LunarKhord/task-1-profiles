@@ -1,0 +1,14 @@
+{
+  "routes": [
+    {
+      "src": "/api/profiles",
+      "dest": "/api/profiles",
+      "methods": ["POST", "GET"]
+    },
+    {
+      "src": "/api/profiles/(?<id>[^/]*)",
+      "dest": "/api/profiles?id=$id",
+      "methods": ["GET", "DELETE"]
+    }
+  ]
+}
