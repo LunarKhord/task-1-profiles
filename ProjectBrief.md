@@ -128,6 +128,8 @@ Idempotency: If the same name is submitted again, do not create a new record. Re
 }
 
 
+
+
 2. GET /api/profiles/{id}
 
 Success response (200):
