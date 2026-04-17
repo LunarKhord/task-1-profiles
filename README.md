@@ -5,9 +5,8 @@ A Go-based REST API that aggregates gender, age, and nationality predictions fro
 
 ## 🚀 Live API Base URL
 
-`https://your-deployed-app-url.com`
+`https://task-1-profiles.vercel.app/`
 
-> Replace with your actual Render/Vercel/other deployed URL.
 
 ## 📋 Features
 
@@ -30,7 +29,7 @@ A Go-based REST API that aggregates gender, age, and nationality predictions fro
 - **Database:** PostgreSQL Remote
 - **UUID:** UUID v7 (RFC 9562 compliant)
 - **External APIs:** Genderize, Agify, Nationalize
-- **Deployment:** Render / Vercel / Any cloud platform
+- **Deployment:** Vercel 
 
 ## API Documentation
 
